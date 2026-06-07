@@ -1,0 +1,6 @@
+{
+  "name": "عالم الأطفال التعليمي - Kids Learning World",
+  "description": "منصة تعليمية تفاعلية وممتعة للأطفال لتعلم الحروف العربية، الأرقام، الألوان، والأشكال مع وسائط متعددة وألعاب ذكية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

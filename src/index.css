@@ -1,0 +1,99 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;950&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Cairo', system-ui, -apple-system, sans-serif;
+  --font-mono: 'Cairo', monospace;
+}
+
+/* Custom RTL-friendly scrollbar & global body defaults */
+body {
+  font-family: 'Cairo', system-ui, sans-serif;
+  background-color: #F0F9FF; /* Sky 50 background to match Vibrant Palette theme */
+  overflow-x: hidden;
+  direction: rtl;
+  text-align: right;
+}
+
+/* Playful 3D Button Shadows (Active/Click state translates downward and removes the shadow) */
+.btn-vibrant-3d-amber {
+  box-shadow: 0 4px 0 #D97706; /* rgb(217, 119, 6) */
+  transition: all 0.1s ease-in-out;
+}
+.btn-vibrant-3d-amber:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0 #D97706;
+}
+
+.btn-vibrant-3d-rose {
+  box-shadow: 0 4px 0 #BE123C; /* rose-700 */
+  transition: all 0.1s ease-in-out;
+}
+.btn-vibrant-3d-rose:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0 #BE123C;
+}
+
+.btn-vibrant-3d-emerald {
+  box-shadow: 0 4px 0 #047857; /* emerald-700 */
+  transition: all 0.1s ease-in-out;
+}
+.btn-vibrant-3d-emerald:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0 #047857;
+}
+
+.btn-vibrant-3d-indigo {
+  box-shadow: 0 4px 0 #4338CA; /* indigo-700 */
+  transition: all 0.1s ease-in-out;
+}
+.btn-vibrant-3d-indigo:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0 #4338CA;
+}
+
+.btn-vibrant-3d-sky {
+  box-shadow: 0 4px 0 #0369A1; /* sky-700 */
+  transition: all 0.1s ease-in-out;
+}
+.btn-vibrant-3d-sky:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0 #0369A1;
+}
+
+.btn-vibrant-3d-purple {
+  box-shadow: 0 4px 0 #6B21A8; /* purple-700 */
+  transition: all 0.1s ease-in-out;
+}
+.btn-vibrant-3d-purple:active {
+  transform: translateY(4px);
+  box-shadow: 0 0px 0 #6B21A8;
+}
+
+/* Smooth child bounce transitions */
+.hover-scale-102:hover {
+  transform: scale(1.02);
+}
+
+.hover-scale-103:hover {
+  transform: scale(1.03);
+}
+
+.hover-scale-105:hover {
+  transform: scale(1.05);
+}
+
+/* TV screen flicker effect placeholder */
+.tv-flicker {
+  position: relative;
+}
+.tv-flicker::after {
+  content: " ";
+  display: block;
+  position: absolute;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+  z-index: 2;
+  background-size: 100% 2px, 3px 100%;
+  pointer-events: none;
+}
